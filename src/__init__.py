@@ -1,0 +1,2 @@
+"""Credit scoring project package."""
+
